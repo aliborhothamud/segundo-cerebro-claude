@@ -1,0 +1,19 @@
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Obsidian: o estado da janela muda a cada clique e não vai para o git
+.obsidian/workspace*.json
+.obsidian/cache
+.trash/
+
+# Segredo nunca entra
+.env
+*.env
+*.pem
+*.key
+
+# Lixo de ferramenta
+__pycache__/
+node_modules/

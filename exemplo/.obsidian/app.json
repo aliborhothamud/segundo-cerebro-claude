@@ -1,0 +1,10 @@
+{
+  "userIgnoreFilters": [
+    "_sistema/",
+    "node_modules/"
+  ],
+  "useMarkdownLinks": false,
+  "newLinkFormat": "shortest",
+  "alwaysUpdateLinks": true,
+  "showUnsupportedFiles": false
+}

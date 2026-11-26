@@ -1,0 +1,40 @@
+name: testes
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testes:
+    name: ${{ matrix.os }} · Python ${{ matrix.python }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+        python: ["3.9", "3.12"]
+        # A imagem ubuntu-latest (26.04) não tem mais o Python 3.9: o 3.9 no Linux roda no 24.04.
+        exclude:
+          - os: ubuntu-latest
+            python: "3.9"
+        include:
+          - os: ubuntu-24.04
+            python: "3.9"
+    env:
+      PYTHONUTF8: "1"
+      PYTHONIOENCODING: "utf-8"
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+
+      - name: Configura o git (os testes fazem commits de verdade)
+        run: |
+          git config --global user.name "CI segundo-cerebro"
+          git config --global user.email "ci@exemplo.invalid"
+          git config --global init.defaultBranch main
+
+      - name: Testes
+        run: python -m unittest discover -s testes -v
