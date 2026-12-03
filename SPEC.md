@@ -6,7 +6,7 @@ Fonte única do que este repo é. Todo agente que trabalha aqui lê este arquivo
 Um kit aberto (MIT no código, CC BY 4.0 no texto) e um tutorial **em português** para montar um segundo cérebro
 com **Claude Code + Obsidian + git/GitHub**, no método chamado **Central**. Público: empresário ou profissional que
 usa o Claude Code mas não é dev. Funciona em **macOS e Windows** (e Linux de brinde).
-Autor: Ali Hamud (Montaha Labs). Nunca citar o empregador do autor, clientes, nomes reais de terceiros ou caminhos pessoais.
+Autor: Ali Hamud (Pulpo Labs). Nunca citar o empregador do autor, clientes, nomes reais de terceiros ou caminhos pessoais.
 
 ## Decisões fechadas (não reabrir)
 1. Núcleo: pasta de markdown + git + Claude Code + Obsidian (Obsidian é a janela de leitura; o cérebro nunca depende dele).

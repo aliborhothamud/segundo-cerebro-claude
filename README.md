@@ -140,4 +140,4 @@ segundo-cerebro-claude/
 
 ## Crédito
 
-Criado por **Ali Hamud · Montaha Labs**.
+Criado por **Ali Hamud · Pulpo Labs**.

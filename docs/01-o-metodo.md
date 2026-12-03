@@ -44,7 +44,7 @@ cerebro/                  ← a pasta pai (o nome é você quem escolhe)
 | `Privado/` | O sensível: salário, margem, contrato com valor, dado pessoal de cliente, saúde. | Fora do cérebro e fora do git. O Claude só lê quando você pedir. |
 
 A anatomia da pasta `empresa/` (clientes, produtos, processos, projetos) vem do programa **Digitally Enabled
-Leaders**, da Montaha Labs.
+Leaders**, da Pulpo Labs.
 
 Tem mais de uma empresa? O instalador pergunta, e no lugar de `empresa/` cria `areas/<nome-da-empresa>/`, uma
 pasta por empresa, cada uma com as mesmas quatro subpastas.

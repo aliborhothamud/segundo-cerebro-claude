@@ -95,4 +95,4 @@ O kit é aberto: código em MIT, texto em CC BY 4.0. Contribuições que ajudam 
 - **Prompts novos** para `prompts/`, no mesmo formato dos existentes: para que serve, pré-requisitos, o prompt, o
   que esperar e como conferir.
 
-Criado por **Ali Hamud · Montaha Labs**.
+Criado por **Ali Hamud · Pulpo Labs**.
